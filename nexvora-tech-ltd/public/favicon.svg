@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Nexvora Tech N logo">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="8" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2140"/>
+      <stop offset="0.48" stop-color="#533AFD"/>
+      <stop offset="1" stop-color="#070B1E"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="18" y1="18" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#00D4FF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.325 0 0 0 0 0.227 0 0 0 0 0.992 0 0 0 0.88 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="5" y="5" width="54" height="54" rx="11" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M18 46V18h6.8l14.4 17.6V18H46v28h-6.8L24.8 28.4V46H18Z" fill="#F8FAFC"/>
+  <path d="M24.8 18 46 46h-7.2L18 18h6.8Z" fill="url(#mark)" filter="url(#glow)"/>
+</svg>

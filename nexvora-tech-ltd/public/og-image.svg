@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Nexvora Tech LTD preview image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B1E"/>
+      <stop offset="0.45" stop-color="#111A3A"/>
+      <stop offset="1" stop-color="#533AFD"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="250" y1="180" x2="940" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#9FB1FF"/>
+      <stop offset="1" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 0h1200v630H0z" fill="none"/>
+  <g opacity="0.22">
+    <path d="M0 146h1200M0 286h1200M0 426h1200M176 0v630M376 0v630M576 0v630M776 0v630M976 0v630" stroke="#fff" stroke-width="1"/>
+  </g>
+  <rect x="84" y="84" width="1032" height="462" rx="26" fill="#0F172A" fill-opacity="0.64" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="120" y="180" fill="#00D4FF" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="5">NEXVORA TECH LTD</text>
+  <text x="120" y="292" fill="url(#mark)" font-family="Arial, sans-serif" font-size="72" font-weight="800">Premium Digital</text>
+  <text x="120" y="374" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="72" font-weight="800">Product Studio</text>
+  <text x="120" y="452" fill="#AAB4CF" font-family="Arial, sans-serif" font-size="30">Web, AI chatbots, Flutter apps, Power BI dashboards, automation, graphics and cloud solutions.</text>
+</svg>
