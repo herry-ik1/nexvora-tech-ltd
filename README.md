@@ -38,13 +38,4 @@ Do not upload `node_modules` or `dist` to GitHub.
 
 The contact form sends mail through the Vercel serverless function at `api/contact.js`.
 
-Set these environment variables in Vercel before deploying:
-
-```bash
-SMTP_USER=nexvoratechltd@gmail.com
-SMTP_PASS=your-gmail-app-password
-CONTACT_TO_EMAIL=nexvoratechltd@gmail.com
-```
-
-Use a Gmail App Password for `SMTP_PASS`; do not put the password in frontend code.
 
