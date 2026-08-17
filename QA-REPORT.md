@@ -35,7 +35,7 @@ The Nexvora Tech LTD React/Vite website was audited as a production landing site
 | public/og-image.svg | Social preview image asset was missing | Low | Added branded Open Graph SVG asset |
 | src/App.jsx | No React-level fallback if a component throws | High | Wrapped app with ErrorBoundary |
 | src/components/ErrorBoundary.jsx | Component did not exist | High | Added production-friendly fallback UI |
-| src/components/Testimonials.jsx | Client-style testimonials looked unsupported for a startup | Medium | Replaced with neutral quality signals |
+| src/components/Testimonials.jsx | Client-style testimonials looked unsupported for a young company | Medium | Replaced with neutral quality signals |
 | src/components/Testimonials.jsx | Auto carousel ignored reduced motion preference | Medium | Disabled interval animation when reduced motion is preferred |
 | src/components/Hero.jsx | Decorative repeated animations ignored reduced motion preference | Medium | Added reduced-motion guards |
 | src/components/NexvoraAI.jsx | Chat input lacked an accessible label | Medium | Added aria-label |
@@ -107,7 +107,7 @@ Security scan note: rg matched words like "api key" and "password" inside src/co
 | Item | Reason |
 | --- | --- |
 | No custom backend contact form added | The project is a static Vite site and no backend/email provider was requested or configured |
-| No fake portfolio/client claims added | Nexvora is a startup, so unsupported claims were avoided |
+| No fake portfolio/client claims added | Unsupported claims were avoided while Nexvora builds its public portfolio |
 | npm install client error not patched | The pnpm workflow works and npm run scripts work; npm install failure is environment/client-specific |
 
 ## Final Counts
@@ -123,3 +123,5 @@ Issues intentionally not changed: 3
 Final lint result: PASS
 Final build result: PASS
 Final QA status: PASS
+
+

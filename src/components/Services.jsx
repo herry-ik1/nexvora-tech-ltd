@@ -34,7 +34,7 @@ const services = [
     icon: FiSmartphone,
     title: 'App Development',
     label: 'Mobile experiences',
-    description: 'App screens, product flows, prototypes, and mobile-first experiences with practical startup execution.',
+    description: 'App screens, product flows, prototypes, and mobile-first experiences with practical business execution.',
     tools: ['UX flows', 'React Native planning', 'APIs', 'Auth', 'Responsive UI'],
     details: [
       'Mobile app planning, reusable screen systems, onboarding, dashboards, booking flows, and profile journeys.',
@@ -70,12 +70,12 @@ const services = [
     icon: FiPenTool,
     title: 'Graphic Designing',
     label: 'Visual identity',
-    description: 'Brand visuals, social creatives, UI assets, banners, mockups, and credible startup presentation design.',
+    description: 'Brand visuals, social creatives, UI assets, banners, mockups, and credible business presentation design.',
     tools: ['Logo concepts', 'Brand kits', 'Social posts', 'Banners', 'Mockups'],
     details: [
       'Logo concepts, color direction, typography, social media creatives, banners, and business graphics.',
       'Website visuals, app mockup assets, thumbnails, ad creatives, pitch visuals, and presentation material.',
-      'Modern startup-friendly designs prepared for web, social media, slides, and marketing campaigns.',
+      'Modern business-friendly designs prepared for web, social media, slides, and marketing campaigns.',
     ],
   },
   {
@@ -134,7 +134,7 @@ function Services() {
             </h2>
           </div>
           <p className="max-w-2xl text-base leading-8 text-textSecondary lg:justify-self-end">
-            Nexvora combines engineering, automation, analytics, and visual design so a startup can look credible, move fast, and keep the codebase deployable.
+            Nexvora combines engineering, automation, analytics, and visual design so a business can look credible, move fast, and keep the codebase deployable.
           </p>
         </motion.div>
 
@@ -257,3 +257,4 @@ function Services() {
 }
 
 export default Services;
+

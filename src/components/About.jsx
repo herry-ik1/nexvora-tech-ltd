@@ -7,7 +7,7 @@ import { useSectionInView } from '../hooks/useSectionInView';
 
 const stats = [
   { label: 'Pilot Projects', value: 6, suffix: '+', icon: FiTrendingUp },
-  { label: 'Startup Partner', value: 1, suffix: '', icon: FiUsers },
+  { label: 'Growth Partner', value: 1, suffix: '', icon: FiUsers },
   { label: 'Founder Vision', value: 1, suffix: 'x', icon: FiShield },
 ];
 
@@ -54,7 +54,7 @@ function About() {
         <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.25 }}>
           <p className="eyebrow">About Nexvora</p>
           <h2 className="mt-4 font-display text-3xl font-bold tracking-normal text-textPrimary sm:text-5xl">
-            A young startup with a sharp product eye and founder-level ownership.
+            A focused digital company with a sharp product eye and founder-level ownership.
           </h2>
           <p className="mt-6 text-base leading-8 text-textSecondary sm:text-lg">
             Nexvora Tech LTD is founded by Haris Sabir to help businesses move from idea to launch with clean engineering, useful automation, polished visuals, and deployment-ready execution. The company is early, focused, and built around one promise: make digital products feel credible from the first screen.
@@ -78,7 +78,7 @@ function About() {
           className="rounded-md border border-white/10 bg-white/[0.055] backdrop-blur-xl p-5 shadow-lift"
         >
           <div className="border-b border-white/10 pb-5">
-            <p className="eyebrow">Startup dashboard</p>
+            <p className="eyebrow">Company dashboard</p>
             <h3 className="mt-2 font-display text-2xl font-bold text-textPrimary">Current momentum</h3>
           </div>
           <div className="mt-5 grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
@@ -106,3 +106,4 @@ function About() {
 }
 
 export default About;
+

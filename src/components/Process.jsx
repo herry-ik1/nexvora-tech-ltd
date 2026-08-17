@@ -32,7 +32,7 @@ function Process() {
         <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.25 }} className="max-w-3xl">
           <p className="eyebrow">Delivery flow</p>
           <h2 className="mt-4 font-display text-3xl font-bold tracking-normal text-textPrimary sm:text-5xl">
-            A focused process that keeps startup launches calm and clear.
+            A focused process that keeps business launches calm and clear.
           </h2>
         </motion.div>
 
@@ -68,3 +68,4 @@ function Process() {
 }
 
 export default Process;
+

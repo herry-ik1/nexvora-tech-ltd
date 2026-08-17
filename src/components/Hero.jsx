@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { useEffect, useMemo, useState } from 'react';
-import { FiBarChart2, FiCheckCircle, FiCloud, FiCpu, FiLayers, FiMessageCircle, FiPlayCircle, FiZap } from 'react-icons/fi';
+import { FiBarChart2, FiCheckCircle, FiCloud, FiCpu, FiLayers, FiPlayCircle, FiZap } from 'react-icons/fi';
+import { FaWhatsapp } from 'react-icons/fa';
 import { cardVariant, fadeUp, staggerContainer } from '../animations/variants';
 
 function useTyping(words) {
@@ -42,7 +43,7 @@ const capabilityRows = [
 ];
 const stats = [
   { value: '6+', label: 'Pilot builds' },
-  { value: '1', label: 'Startup partner' },
+  { value: '1', label: 'Growth partner' },
   { value: '24h', label: 'Discovery response' },
 ];
 
@@ -74,7 +75,7 @@ function Hero() {
           </div>
           <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-normal sm:text-6xl lg:text-7xl">
             <span className="premium-title">Launch-ready digital systems</span>{' '}
-            <span className="text-textPrimary">for ambitious startups.</span>
+            <span className="text-textPrimary">for ambitious businesses.</span>
           </h1>
           <div className="mt-6 min-h-10 text-xl font-extrabold text-cyan sm:text-3xl">
             We build {typedText}
@@ -90,7 +91,7 @@ function Hero() {
               Explore Services <FiPlayCircle aria-hidden="true" />
             </button>
             <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="ghost-button">
-              Start on WhatsApp <FiMessageCircle aria-hidden="true" />
+              WhatsApp <FaWhatsapp aria-hidden="true" />
             </a>
           </div>
 
@@ -168,4 +169,5 @@ function Hero() {
 }
 
 export default Hero;
+
 

@@ -1,6 +1,7 @@
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { FiArrowUpRight, FiMenu, FiX } from 'react-icons/fi';
+import { FaWhatsapp } from 'react-icons/fa';
 
 const whatsappLink = 'https://wa.me/923702063488';
 
@@ -88,7 +89,7 @@ function Navbar() {
           </span>
           <span className="min-w-0 leading-tight">
             <span className="block truncate font-display text-lg font-bold text-textPrimary">Nexvora Tech</span>
-            <span className="block truncate text-[11px] font-bold uppercase tracking-[0.2em] text-textSecondary">LTD Startup</span>
+            <span className="block truncate text-[11px] font-bold uppercase tracking-[0.2em] text-textSecondary">LTD Company</span>
           </span>
         </button>
 
@@ -105,7 +106,7 @@ function Navbar() {
             </button>
           ))}
           <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="accent-button px-4 py-2">
-            Let&apos;s Talk <FiArrowUpRight aria-hidden="true" />
+            WhatsApp <FaWhatsapp aria-hidden="true" />
           </a>
         </div>
 
@@ -155,7 +156,7 @@ function Navbar() {
                   </button>
                 ))}
                 <a href={whatsappLink} target="_blank" rel="noopener noreferrer" onClick={() => setIsOpen(false)} className="accent-button w-full">
-                  Let&apos;s Talk <FiArrowUpRight aria-hidden="true" />
+                  WhatsApp <FaWhatsapp aria-hidden="true" />
                 </a>
               </div>
             </motion.div>
@@ -167,3 +168,5 @@ function Navbar() {
 }
 
 export default Navbar;
+
+
